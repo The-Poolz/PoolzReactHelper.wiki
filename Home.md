@@ -1,12 +1,12 @@
-### Development
+## Development
 
-## Login
+### Login
 
 Need to be a member of Poolz Team ([@poolzfinance](https://www.npmjs.com/))
 
 `pnpm login`
 
-## Test & Build
+### Test & Build
 
 After changing the code, it needs to be tested
 
@@ -18,7 +18,7 @@ For testing, install pack to the test app
 
 `yarn add <path_to_pack>`
 
-## Publish package
+### Publish package
 
 First you need to `git commit`, then set new version (one of `patch`, `minor`, `major`)
 
