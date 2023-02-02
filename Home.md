@@ -2,7 +2,7 @@
 
 ### Login
 
-Need to be a member of Poolz Team ([@poolzfinance](https://www.npmjs.com/))
+Need to be a member of Poolz Team ([@poolzfinance](https://www.npmjs.com/settings/poolzfinance/members))
 
 `pnpm login`
 
